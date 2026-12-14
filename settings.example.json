@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "hotkey": "right shift",
+  "microphone": null,
+  "beep": true,
+  "trailing_space": true,
+  "min_seconds": 0.35,
+  "max_seconds": 120.0,
+  "model": "nemo-parakeet-tdt-0.6b-v3",
+  "quantization": "int8",
+  "threads": 8,
+  "replacements": {}
+}

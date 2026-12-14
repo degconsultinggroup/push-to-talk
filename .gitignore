@@ -1,0 +1,14 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded local ONNX models (~640 MB)
+model/
+
+# Local runtime state, machine-specific settings, and Windows shortcuts
+ptt.log
+settings.json
+*.lnk
+*.bak
